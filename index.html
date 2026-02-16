@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="en">
+    <head>
+         <title>Hiblang Sinag Audition</title>
+         <meta charset="utf-8">
+         <link href="./style.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <h1>Audition Signup: Ako Kiko - The Musical</h1>
+        <img id="formBanner" src="./stage.jpg" alt="A Musical Theatre Stage">
+        <div>
+            
+            <h2>Audition Requirements:</h2>
+                <ol>
+                    <li>Fill out this application form.</li>
+                    <li>Prepare a short skit to do (sing, dance, or act).</li>
+                    <li>Show up at Room 143 on your scheduled time (morning or afternoon).</li>
+                    <li>Participate in a brief interview with the organizers.</li>
+                    <li>Check the bulletin board on <span class="dateResults">February 27, 2026</span> for results!</li>
+                </ol>
+        </div>
+
+            <hr>
+            <h2>Application Form</h2>
+            <form method="post" action="https://script.google.com/macros/s/AKfycbz6cewkwC6P68-qotOokhBb_v1Zxr3aozRItX-rFramd4p_7R3XzwHLj7o1mN-6Okez/exec">
+        <!--In this I input a text for their Name--> 
+        <div class="informationAudition">
+                <label for="fullName">Full Name:</label>
+                <input id="fullName" name="name" type="text" placeholder="First and Last Name" required>
+        </div>
+
+        <!--Input a text for their School Program-->
+        <div class="informationAudition">
+                <label for="schoolProgram">School Program/Major:</label>
+                <input id="schoolProgram" name="program" type="text" placeholder="e.g. Arts, Science, Business">
+        </div>
+
+        <!--Input select for their Age-->
+        <div class="informationAudition">
+                <label for="ageSelect">Age:</label>
+                <select id="ageSelect" name="age">
+                    <option value="16">16</option>
+                    <option value="17">17</option>
+                    <option value="18">18</option>
+                    <option value="19">19</option>
+                    <option value="20">20</option>
+                    <option value="21">21</option>
+                    <option value="22">22</option>
+                    <option value="23">23</option>
+                </select>
+        </div>
+
+        <!--Input the radio to choose their desired schedule-->
+        <div class="informationAudition">
+            <span>Preferred Audition Time:</span><br>
+            <input id="morning" type="radio" name="timeSlot" value="Morning">
+            <label for="morning">Morning (9am - 12pm)</label>
+            <br> <input id="afternoon" type="radio" name="timeSlot" value="Afternoon">
+            <label for="afternoon">Afternoon (1pm - 4pm)</label>
+        </div>
+
+        <!--Input text for their email regarding contact information-->
+        <div class="informationAudition">
+                <label for="email">School Email:</label>
+                <input type="email" id="email" name="email" placeholder="student@school.edu">
+        </div>
+
+         <!--Input text for them to write their experiences in singing, dancing, or acting-->
+        <div class="informationAudition">
+                <label for="experience">Past Experiences:</label><br>
+                <textarea id="experience" name="experience" rows="4" cols="40" placeholder="Tell us about your past experiences in performing..."></textarea>
+        </div>
+
+         <!--Input text for them to answer why they want a role in this play-->
+        <div class="informationAudition">
+                <label for="motivation">Why do you want to join this play?</label>
+                <textarea id="motivation" name="motivation" rows="4" placeholder="Write in 1-2 sentences, why you deserve to be a part of this play..."></textarea>
+        </div>        
+        
+        <!--New form code where I use checkbox for them to agree in the audition and play-->
+        <div class="informationAudition">
+            <input type="checkbox" id="consent" name="agreement" required>
+            <label for="consent" id="checkboxLabel">I agree to attend all rehearsals and follow the school code of conduct.</label>
+        </div>
+        
+        <button type="submit">Submit Audition Request</button>
+        </form>
+
+    </body>
+    </html>
